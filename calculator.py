@@ -1,1 +1,1 @@
-print("main")
+print(f"1+2 = {1+2}")
